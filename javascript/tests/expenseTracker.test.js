@@ -105,7 +105,18 @@ describe('ExpenseTracker — my tests', () => {
   beforeEach(() => {
     tracker = new ExpenseTracker();
   });
+describe('ExpenseTracker — custom test', () => {
+  let tracker;
 
+  beforeEach(() => {
+    tracker = new ExpenseTracker();
+  });
+
+  test('example test for custom cases', () => {
+    tracker.addIncome(100, 'salary', 'Job');
+    expect(tracker.getBalance()).toBe(100);
+  });
+});
   // TODO: write your tests here
   // Think about cases like:
   //  - What happens with decimal amounts?
